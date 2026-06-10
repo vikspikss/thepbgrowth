@@ -1,0 +1,7 @@
+[build]
+  publish = "your-publish-directory/"
+
+[[redirects]]
+  from = "/booking"
+  to = "https://your-booking-page.com"
+  status = 301
